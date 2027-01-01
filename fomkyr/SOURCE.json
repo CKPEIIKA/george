@@ -19,8 +19,8 @@
       "originalSha256": "81ef045823e8c497ea45ece5e498f6b63df285466aaee1445e721505f400b834"
     },
     "README.md": {
-      "bytes": 30238,
-      "sha256": "6e5624e70d7b894c144fdec8406699d1ef89b9cd7c0b5015ef8e119d91494609",
+      "bytes": 30218,
+      "sha256": "41cca7ae9efa7ff97f6b75289af13cecc2b201dfbeb4e6fa5e7ff6f845e1bd42",
       "originalSha256": "5228e1adab7cda107101829daa28ada54a51cc5a3232e56bfd7f598bdeb08419"
     },
     "README_RU.md": {
@@ -49,8 +49,9 @@
       "originalSha256": "5a15b2e3bec6f7000294521176660b478927b86b22fd31465f1ef4dc8f986baa"
     },
     "docs/ANICK.md": {
-      "bytes": 5384,
-      "sha256": "ce65ddecda413761633998e25ec0fad296d653824a99429d0fd502fe6788c5de"
+      "bytes": 5369,
+      "sha256": "d878bee3ec4bd40cfa262e925c6974fc9f399ed675582a5b1b261fe7b9f54202",
+      "originalSha256": "ce65ddecda413761633998e25ec0fad296d653824a99429d0fd502fe6788c5de"
     },
     "docs/COOPERATIVE_RESOURCES.md": {
       "bytes": 10531,
@@ -82,8 +83,9 @@
       "originalSha256": "20564aba18d54ea4f9aaea53cfa58622553ceeadff8bdbdb10d9e617b8b51627"
     },
     "docs/POINCARE.md": {
-      "bytes": 3980,
-      "sha256": "fe501744ad74ffd60c4f624092e3a7c43806977d1af97d0fa4efdf9df13d4f70"
+      "bytes": 3966,
+      "sha256": "ec8779048dc67de382c5ce1df6d7ed494ce65722d17fee33151ebee78fa9f61d",
+      "originalSha256": "fe501744ad74ffd60c4f624092e3a7c43806977d1af97d0fa4efdf9df13d4f70"
     },
     "docs/REDUCER_TAIL_CACHE.md": {
       "bytes": 2861,

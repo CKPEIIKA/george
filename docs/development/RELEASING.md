@@ -6,8 +6,12 @@ Finish source, version, defaults and interface changes before starting release
 checks. Regenerate `web/engine/fomkyr/build.json` with
 `node tools/fomkyr-manifest.mjs` when its recorded assets change.
 
-The standalone Kircracker investigation is excluded from George release checks
-and source archives. Validate it separately when changing that tool.
+Keep this repository focused on the Gröbner solver, its interfaces, tests
+and documentation. Use `local/` for local solver runs. Maintain Lean proofs,
+manuscripts and private tools in a separate workspace.
+
+The release tests check the Git index and both source downloads. The Pages
+builder also checks the source tree before creating a site.
 
 ```sh
 npm run release:check

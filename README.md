@@ -74,7 +74,6 @@ settings and runtime. [Methods, data and comparisons with Bergman and Singular](
 |---|---|
 | Browser usage | [User guide](docs/USER-GUIDE.md) |
 | Native C engine | [Fomkyr](fomkyr/README.md) |
-| FK dimensions and certificates | [Kircracker](kircracker/README.md) |
 | Resolution output | [Export format](docs/RESOLUTION-EXPORT.md) |
 | Builds, tests and architecture | [Development](docs/development/DEVELOPMENT.md) |
 | Mathematical checks and scope | [Validation](docs/development/VALIDATION.md) |
@@ -86,5 +85,5 @@ records the independent comparisons and their scope.
 ## License and credits
 
 George's code is available under the Bergman General Public License or
-GPL-2.0-or-later. Fomkyr and Kircracker are MIT licensed; bundled components
-retain their own licenses. See [LICENSE.md](LICENSE.md) and [credits](docs/CREDITS.md).
+GPL-2.0-or-later. Fomkyr uses the MIT license. Bundled components retain their
+own licenses. See [LICENSE.md](LICENSE.md) and [credits](docs/CREDITS.md).

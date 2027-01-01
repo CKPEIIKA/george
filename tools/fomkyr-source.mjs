@@ -1,11 +1,13 @@
 // Stage the current subproject without copying local reports or native products.
 import fs from 'node:fs';
+import {isPrivatePath} from './release-scope.mjs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 
 export const FOMKYR_SOURCE = 'fomkyr';
 export function fomkyrSourceInput(relative) {
-  return !/^fk_gate\/(?:evidence|dist)(?:\/|$)/.test(relative)
+  return !isPrivatePath(relative)
+    && !/^fk_gate\/(?:evidence|dist)(?:\/|$)/.test(relative)
     && !/^(?:results|\.cache)(?:\/|$)/.test(relative)
     && !(relative.startsWith('dist/') && !relative.endsWith('.wasm'))
     && !/^fomkyr-job(?:\/|$)/.test(relative)

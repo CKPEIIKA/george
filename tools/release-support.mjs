@@ -1,5 +1,6 @@
 // Shared identities, atomic reports and append-only timing for local release work.
 import fs from 'node:fs';
+import {isPrivatePath} from './release-scope.mjs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
@@ -46,7 +47,7 @@ export function validationSnapshot() {
   return inventory(['package.json', 'package-lock.json', 'README.md', 'LICENSE.md', '.gitignore', 'web', 'test', 'tools',
     'fomkyr', '.github/workflows/pages.yml'], file =>
     !file.startsWith('web/sources/') && (!file.startsWith('fomkyr/') || fomkyrSourceInput(file.slice('fomkyr/'.length)))
-    && !/^kircracker\/(?:bin|evidence|results-local|kircracker-work|\.cache)(?:\/|$)/.test(file)
+    && !isPrivatePath(file)
     && !file.endsWith('.so') && !file.includes('/__pycache__') && !file.endsWith('.pyc'));
 }
 export function engineHashes() {

@@ -60,20 +60,23 @@ __pycache__/
 # Optional independent Fomkyr audit executable.
 /fomkyr/dist/packed-basis-audit
 
-# Standalone Kircracker builds, proof replay and computation workspaces.
-/kircracker/bin/
-/kircracker/evidence/
-/kircracker/results-local/
-/kircracker/kircracker-work/
-/kircracker/.cache/
-/kircracker/.local-deps/
+# Private investigations and manuscripts stay outside the published project.
+/kircracker/
+/tools/refresh-kircracker-inventory.mjs
+/private/
+/proofkit/
+/research/
+/manuscripts/
+/paper/
+/theory/
+*.lean
+*.olean
+*.ipynb
+*.sage
+*.bib
+*.tex
+!vendor/bergman-1.001/src/anick/doc/*.tex
 
-# Kircracker's proof archive is a release asset (sha256 in kircracker/proof/CONTENTS.json);
-# these data files are extracted or derived from it on first use.
-/kircracker/proof/*.zip
-/kircracker/data/base-through13.json
-/kircracker/data/degree14-radical.json
-/kircracker/data/star14-leading-words.json
 # Built from the published commit by tools/pages-tree.mjs; ecl-source is fixed.
 /web/sources/george-source.tar.gz
 /web/sources/fomkyr-source.tar.gz

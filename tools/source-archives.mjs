@@ -2,6 +2,7 @@
 // carries exactly the sources of the code it serves. Local and CI builds of the
 // same commit produce identical bytes. The ECL archive is fixed and stays in git.
 import fs from 'node:fs';
+import {isPrivatePath} from './release-scope.mjs';
 import os from 'node:os';
 import path from 'node:path';
 import zlib from 'node:zlib';
@@ -20,8 +21,13 @@ const LIMIT = 20 * 1024 * 1024;
 const gzip = bytes => zlib.gzipSync(bytes, {level: 9});
 
 export function georgeSourceArchive(commit = 'HEAD') {
+  // Older tags include private helpers under tools/. Exclude them even when
+  // rebuilding an old source download with the current packager.
+  const paths = execFileSync('git', ['ls-tree', '-r', '-z', '--name-only', commit, '--', ...GEORGE_PATHS],
+    {encoding: 'utf8', maxBuffer: 1 << 26}).split('\0');
+  const privateFiles = paths.filter(isPrivatePath).map(file => ':(exclude,literal)' + file);
   const tar = execFileSync('git', ['archive', '--format=tar', commit, '--', ...GEORGE_PATHS,
-    ...GEORGE_EXCLUDES.map(pattern => ':(exclude)' + pattern)], {maxBuffer: 1 << 30});
+    ...privateFiles, ...GEORGE_EXCLUDES.map(pattern => ':(exclude)' + pattern)], {maxBuffer: 1 << 30});
   const archive = gzip(tar);
   if (archive.length >= LIMIT) throw Error('George source archive exceeds the 20 MiB source-package allowance.');
   return archive;

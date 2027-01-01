@@ -1,8 +1,8 @@
 # Hilbert and associated-monomial Poincaré–Betti series
 
 Fomkyr computes these series in its C kernel. George's **Compute → Hilbert and
-Poincaré–Betti series** task calls that kernel through WebAssembly. No Kircracker
-installation or Python runtime is needed.
+Poincaré–Betti series** task calls that kernel through WebAssembly. The browser
+runs the calculation locally.
 
 For a homogeneous presentation with completed Gröbner basis G, let M be its
 minimal leading-word antichain and let Amon = k⟨X⟩/(M). The output is

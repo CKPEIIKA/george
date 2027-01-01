@@ -7,7 +7,7 @@ Select **Compute → Anick resolution** with Fomkyr in George, or run:
 ```
 
 The implementation is part of Fomkyr's C kernel, shared by the native CLI and
-all four Wasm variants. Python, Kircracker and Bergman are not runtime dependencies.
+all four Wasm variants. The runtime needs neither Python nor Bergman.
 
 ## Scope and output
 

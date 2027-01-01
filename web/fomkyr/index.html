@@ -32,7 +32,7 @@ make
 <p>Use <code>--poincare</code> to export both series through the completed degree:</p>
 <pre><code>./dist/fomkyr -i fixtures/user-form.bg -d 8 -j 4 --memory 1G \
   --workdir fk6-series --poincare --human</code></pre>
-<p>Outputs include <code>hilbert.json</code>, <code>poincare.json</code>, <code>poincare.csv</code> and <code>result.pb</code>. In George, select <strong>Hilbert and Poincaré–Betti series</strong> under <strong>Compute</strong> with Fomkyr selected. This uses Fomkyr&#39;s C counter without Kircracker or Python.</p>
+<p>Outputs include <code>hilbert.json</code>, <code>poincare.json</code>, <code>poincare.csv</code> and <code>result.pb</code>. In George, select <strong>Hilbert and Poincaré–Betti series</strong> under <strong>Compute</strong> with Fomkyr selected. This uses Fomkyr&#39;s C counter directly.</p>
 <p>A C11 compiler, make and POSIX threads are sufficient for native execution. Node.js and Python are used by optional Wasm tools and test utilities. <code>make install PREFIX=/desired/prefix</code> installs the executable and manual page. See <a href="https://github.com/CKPEIIKA/george/blob/main/fomkyr/docs/INTEGER_ARITHMETIC.md">exact integer arithmetic</a> for the GCD algorithms and their independent validation.</p>
 <p>The optional multiply, leading-word and backward Gröbner criteria are available through <code>--gm</code>. See <a href="https://github.com/CKPEIIKA/george/blob/main/fomkyr/docs/NC_GM.md">exact filtering and checkpoint compatibility</a>.</p>
 <h2 id="whole-degree-pair-planning">WHOLE-DEGREE PAIR PLANNING</h2>

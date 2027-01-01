@@ -9,8 +9,6 @@
 - Updated Fomkyr with retained-row growth, aligned reusable buffers and
   memory-aware recovery of parked reductions.
 - Rebuilt the four browser engine variants from the current kernel.
-- Kept the investigative Kircracker tool outside the George release checks
-  and downloadable source archive.
 - Reduction defaults remain unchanged; the existing series and algebra Anick
   task choices are enabled for Fomkyr.
 - Fit default hash tables into small memory allowances; preserve explicit and
@@ -45,7 +43,7 @@
 ## 0.7.2
 
 - Fomkyr 0.7.2 with ambiguity-word scheduling and optional delta commit reduction.
-- Exact monic, tail-reduced result export and standalone Kircracker subproject.
+- Exact monic, tail-reduced result export.
 - Native and browser correctness checks are separated from long benchmarks.
 
 See the [Fomkyr release notes](../fomkyr/docs/RELEASE_072.md) for engine details.

@@ -59,7 +59,7 @@ Use `--poincare` to export both series through the completed degree:
 
 Outputs include `hilbert.json`, `poincare.json`, `poincare.csv` and `result.pb`.
 In George, select **Hilbert and Poincaré–Betti series** under **Compute** with
-Fomkyr selected. This uses Fomkyr's C counter without Kircracker or Python.
+Fomkyr selected. This uses Fomkyr's C counter directly.
 
 A C11 compiler, make and POSIX threads are sufficient for native execution.
 Node.js and Python are used by optional Wasm tools and test utilities.

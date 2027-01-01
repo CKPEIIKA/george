@@ -2,6 +2,7 @@
 // Symbolic links in web/ are replaced by the files they name, and the George
 // and fomkyr source archives are built from the same commit.
 import fs from 'node:fs';
+import {checkReleasePaths} from './release-scope.mjs';
 import os from 'node:os';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
@@ -12,6 +13,7 @@ export function pagesTree(sourceCommit){
   const env={...process.env,GIT_INDEX_FILE:path.join(temporary,'index')};
   const git=(args,input)=>execFileSync('git',args,{env,input,encoding:'utf8',maxBuffer:1<<26}).trim();
   try{
+    checkReleasePaths(git(['ls-tree','-r','--name-only','-z',sourceCommit]).split('\0'));
     git(['read-tree',`${sourceCommit}:web`]);
     for(const line of git(['ls-files','-s','-z']).split('\0').filter(Boolean)){
       const [info,file]=line.split('\t'),[mode,link]=info.split(' ');

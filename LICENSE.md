@@ -67,14 +67,6 @@ and the retained-file inventory are recorded in `fomkyr/SOURCE.json`. Runtime bi
 notice are in `web/engine/fomkyr/`. Generated benchmark stores and reports are
 not part of the corresponding source.
 
-### Kircracker
-
-The standalone `kircracker/` subproject is MIT licensed, with its original notice
-in `kircracker/LICENSE`. Its source provenance and retained proof inputs are
-recorded in `kircracker/SOURCE.json` and `kircracker/proof/CONTENTS.json`.
-Kircracker is separate from the browser engines. Its optional exact verifier
-links the system GMP library under GMP's own license.
-
 ### Bergman / ECL
 
 The WebAssembly engine statically links:
